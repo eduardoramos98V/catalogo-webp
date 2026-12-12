@@ -1,0 +1,718 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#fbf5ed">
+  <meta name="description" content="Catálogo de Ventas José Ramos. Ropa, cobertores, cocina y calzado.">
+  <title>Catálogo | Ventas José Ramos</title>
+  <style>
+    :root {
+      --paper: #fbf5ed;
+      --ink: #321a16;
+      --accent: #b63812;
+      --line: #e1d3c6;
+      --muted: #735f58;
+      --serif: Georgia, "Times New Roman", serif;
+      --sans: Arial, Helvetica, sans-serif
+    }
+
+    * {
+      box-sizing: border-box
+    }
+
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: var(--paper);
+      font: 15px var(--sans);
+      -webkit-font-smoothing: antialiased
+    }
+
+    button,
+    input,
+    select {
+      font: inherit;
+      color: inherit
+    }
+
+    button {
+      cursor: pointer;
+      background: none;
+      border: 0
+    }
+
+    button:focus-visible,
+    a:focus-visible,
+    input:focus-visible,
+    select:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 3px
+    }
+
+    svg {
+      width: 23px;
+      height: 23px;
+      stroke-width: 1.8;
+      flex-shrink: 0
+    }
+
+    .wrap {
+      max-width: 1200px;
+      margin: auto;
+      padding: 0 14px 100px
+    }
+
+    .header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 18px 3px 12px;
+      gap: 12px
+    }
+
+    .logo {
+      display: block;
+      width: min(60%, 263px);
+      height: auto
+    }
+
+    .menu {
+      padding: 6px 0 6px 8px;
+      color: var(--accent)
+    }
+
+    .menu svg {
+      width: 30px;
+      height: 30px;
+      stroke-width: 2.5
+    }
+
+    h1 {
+      font: 700 36px/1.07 var(--serif);
+      margin: 10px 4px 0;
+      letter-spacing: -1.3px
+    }
+
+    .underline {
+      display: block;
+      width: 87px;
+      height: 5px;
+      object-fit: fill;
+      margin: 6px 4px 6px
+    }
+
+    .subtitle {
+      font: 17px/1.4 var(--serif);
+      margin: 5px 5px 13px;
+      color: #625049
+    }
+
+    .search {
+      height: 35px;
+      border: 1px solid #bda99b;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      overflow: hidden;
+      margin: 0 2px 14px
+    }
+
+    .search>svg {
+      margin: 0 11px;
+      width: 20px
+    }
+
+    .search input {
+      flex: 1;
+      min-width: 0;
+      border: 0;
+      outline: none;
+      background: transparent;
+      font-size: 14px
+    }
+
+    .search button {
+      display: grid;
+      place-items: center;
+      align-self: stretch;
+      width: 44px;
+      background: var(--accent);
+      color: white
+    }
+
+    .search button svg {
+      width: 21px
+    }
+
+    .categories {
+      display: flex;
+      gap: 6px;
+      overflow: auto;
+      scrollbar-width: none;
+      padding: 0 0 5px
+    }
+
+    .categories::-webkit-scrollbar {
+      display: none
+    }
+
+    .chip {
+      border: 1px solid #cdbbad;
+      border-radius: 100px;
+      white-space: nowrap;
+      padding: 6px 13px;
+      font-size: 14px;
+      line-height: 1.2
+    }
+
+    .chip.active {
+      background: var(--accent);
+      color: white;
+      border-color: var(--accent);
+      font-weight: 700
+    }
+
+    .toolbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin: 12px 0 12px;
+      gap: 8px;
+      padding: 0 2px
+    }
+
+    .count {
+      font-size: 15px;
+      font-weight: 700
+    }
+
+    .filter {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      border: 1px solid var(--accent);
+      border-radius: 9px;
+      padding: 5px 10px;
+      font-weight: 700
+    }
+
+    .filter svg {
+      color: var(--accent);
+      width: 23px;
+      height: 23px
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 9px 8px
+    }
+
+    .card {
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      background: var(--paper);
+      min-width: 0
+    }
+
+    .photo {
+      display: block;
+      width: 100%;
+      padding: 0;
+      overflow: hidden;
+      background: #f1e4d5;
+      aspect-ratio: 1.64
+    }
+
+    .photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      display: block
+    }
+
+    .card-body {
+      padding: 5px 9px 10px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+      gap: 3px
+    }
+
+    .product-name {
+      padding: 0;
+      text-align: left;
+      font-weight: 700;
+      font-size: 14px;
+      line-height: 1.12;
+      min-height: 31px
+    }
+
+    .price {
+      font: 700 19px/1.2 var(--serif);
+      color: var(--accent);
+      margin: 0 0 2px
+    }
+
+    .price small {
+      font: 700 12px var(--serif)
+    }
+
+    .consult {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 8px;
+      min-height: 27px;
+      border: 1px solid var(--accent);
+      border-radius: 8px;
+      color: var(--accent);
+      font-size: 14px;
+      font-weight: 700;
+      margin-top: auto
+    }
+
+    .consult svg {
+      width: 18px;
+      height: 18px
+    }
+
+    .bottom {
+      position: fixed;
+      z-index: 5;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: var(--paper);
+      border-top: 1px solid #eaded1;
+      display: flex;
+      justify-content: center;
+      padding: 8px 0 max(9px, env(safe-area-inset-bottom));
+      box-shadow: 0 -3px 12px #6d492807
+    }
+
+    .bottom button {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      gap: 3px;
+      position: relative;
+      min-width: 0;
+      flex: 1;
+      max-width: 220px;
+      font-size: 13px
+    }
+
+    .bottom button+button {
+      border-left: 1px solid #cbb9aa
+    }
+
+    .bottom svg {
+      width: 25px;
+      height: 25px
+    }
+
+    .bottom .active {
+      color: var(--accent);
+      font-weight: 700
+    }
+
+    .bottom .active:after {
+      content: "";
+      position: absolute;
+      bottom: -5px;
+      width: 60px;
+      height: 3px;
+      border-radius: 3px;
+      background: var(--accent)
+    }
+
+    .bottom .whatsapp svg {
+      color: #08ad38
+    }
+
+    dialog {
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      background: var(--paper);
+      color: var(--ink);
+      padding: 20px;
+      width: min(92vw, 440px);
+      max-height: 88vh;
+      overflow: auto;
+      box-shadow: 0 12px 50px #321a1630
+    }
+
+    dialog::backdrop {
+      background: #261b1670
+    }
+
+    .dialog-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 14px
+    }
+
+    .dialog-head h2 {
+      font: 700 23px var(--serif);
+      margin: 0
+    }
+
+    .close {
+      display: grid;
+      place-items: center;
+      padding: 5px
+    }
+
+    .detail-img {
+      width: 100%;
+      max-height: 50vh;
+      object-fit: contain;
+      border-radius: 10px;
+      background: #f2e7d9
+    }
+
+    .dialog-action {
+      display: block;
+      text-align: center;
+      width: 100%;
+      color: #fff;
+      background: var(--accent);
+      border-radius: 8px;
+      padding: 12px;
+      text-decoration: none;
+      font-weight: 700;
+      margin-top: 14px
+    }
+
+    .dialog-link {
+      display: block;
+      text-align: left;
+      padding: 12px 0;
+      width: 100%;
+      border-bottom: 1px solid var(--line)
+    }
+
+    .field {
+      display: grid;
+      gap: 5px;
+      margin: 14px 0
+    }
+
+    .field select {
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 10px;
+      background: white
+    }
+
+    .empty {
+      grid-column: 1/-1;
+      text-align: center;
+      padding: 40px;
+      color: var(--muted)
+    }
+
+    @media(min-width:640px) {
+      .wrap {
+        padding-inline: 24px
+      }
+
+      .header {
+        padding-block: 24px
+      }
+
+      .grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 16px
+      }
+
+      .product-name {
+        font-size: 16px
+      }
+
+      .photo {
+        aspect-ratio: 1.35
+      }
+
+      .card-body {
+        padding: 12px
+      }
+
+      .consult {
+        min-height: 36px
+      }
+
+      .search {
+        height: 46px
+      }
+
+      .chip {
+        padding: 9px 18px
+      }
+
+      .price {
+        font-size: 22px
+      }
+
+      .subtitle {
+        font-size: 20px
+      }
+    }
+
+    @media(min-width:1000px) {
+      .grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr))
+      }
+
+      .photo {
+        aspect-ratio: 1.35
+      }
+
+      h1 {
+        font-size: 44px
+      }
+    }
+
+    [hidden] {
+      display: none !important
+    }
+
+    .categories {
+      flex-wrap: wrap;
+      overflow: visible
+    }
+
+    .price.pending {
+      font-size: clamp(.9rem, 3.9vw, 1.1rem)
+    }
+
+    .search:focus-within {
+      outline: 2px solid var(--accent);
+      outline-offset: 2px
+    }
+
+    .price-range {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px
+    }
+
+    .price-range input {
+      width: 100%;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 10px;
+      background: white
+    }
+
+    #filter-note {
+      color: var(--muted);
+      font-size: .9rem
+    }
+
+    #detail-meta dt {
+      font-weight: 700
+    }
+
+    #detail-meta dd {
+      margin: 3px 0 8px
+    }
+
+    .detail-photos {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin: 8px 0
+    }
+
+    .detail-photos button {
+      min-height: 44px;
+      padding: 6px 12px;
+      border: 1px solid var(--accent);
+      border-radius: 8px;
+      color: var(--accent)
+    }
+
+    .detail-photos button[aria-pressed="true"] {
+      background: var(--accent);
+      color: white
+    }
+
+    .hero {
+      display: grid;
+      align-items: center;
+      width: 100%;
+      aspect-ratio: 2.5;
+      min-height: 155px;
+      padding: 12px clamp(12px, 4vw, 48px);
+      border-radius: 14px;
+      background: #efd5bd url("assets/hero.webp") left center/cover no-repeat;
+      margin: 6px 0 14px
+    }
+
+    .hero h1 {
+      margin: 0;
+      font-size: clamp(1.42rem, 6.2vw, 4.2rem);
+      line-height: 1.04
+    }
+
+    .hero-underline {
+      display: block;
+      width: clamp(55px, 18vw, 145px);
+      height: 7px;
+      margin-top: 8px
+    }
+
+    .hero a {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      width: fit-content;
+      min-height: 38px;
+      padding: 6px 9px;
+      margin-top: 7px;
+      font-size: clamp(.75rem, 3.4vw, 1.1rem)
+    }
+
+    .hero a svg {
+      width: 1em;
+      height: 1em
+    }
+
+    .home-categories {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 5px
+    }
+
+    .home-categories button {
+      display: grid;
+      justify-items: center;
+      gap: 4px;
+      min-width: 0;
+      padding: 2px 0;
+      font-weight: 700;
+      font-size: clamp(.68rem, 3.4vw, 1rem)
+    }
+
+    .home-categories img {
+      width: min(100%, 110px);
+      aspect-ratio: 1;
+      object-fit: cover;
+      border-radius: 50%;
+      border: 3px solid #efd5bd
+    }
+
+    .featured-title {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-align: center;
+      font: 700 clamp(1.2rem, 5.5vw, 2.2rem) var(--serif)
+    }
+
+    .featured-title::before,
+    .featured-title::after {
+      content: "";
+      height: 1px;
+      flex: 1;
+      background: var(--accent)
+    }
+  </style>
+</head>
+
+<body>
+  <main class="wrap">
+    <header class="header"><img class="logo" src="assets/logo.png" alt="Ventas José Ramos"><button class="menu"
+        aria-label="Abrir menú" id="open-menu"><i data-lucide="menu"></i></button></header>
+    <section id="home-view">
+      <form class="search" id="home-search" role="search"><i data-lucide="search"></i><input name="query" type="search"
+          placeholder="Buscar productos..." aria-label="Buscar en el catálogo"><button type="submit"
+          aria-label="Buscar"><i data-lucide="search"></i></button></form>
+      <div class="hero">
+        <div>
+          <h1>Todo para<br>tu hogar</h1>
+          <img class="hero-underline" src="assets/underline.png" alt="">
+          <a class="dialog-action" href="#catalogo">Ver catálogo <i data-lucide="chevron-right"
+              aria-hidden="true"></i></a>
+        </div>
+      </div>
+      <nav class="home-categories" id="home-categories" aria-label="Categorías destacadas"></nav>
+      <h2 class="featured-title">Productos destacados</h2>
+      <div class="grid" id="featured"></div>
+    </section>
+    <section id="catalog-view" hidden>
+      <h1>Catálogo</h1><img class="underline" src="assets/underline.png" alt="">
+      <p class="subtitle">Encuentra todo lo que necesitas</p>
+      <form class="search"><i data-lucide="search"></i><input id="search" type="search"
+          placeholder="Buscar productos..." aria-label="Buscar productos"><button type="submit" aria-label="Buscar"><i
+            data-lucide="search"></i></button></form>
+      <nav class="categories" aria-label="Categorías" id="categories"></nav>
+      <div class="toolbar"><span class="count" id="count" aria-live="polite"></span><button class="filter"
+          id="open-filter"><i data-lucide="sliders-horizontal"></i> Filtrar</button></div>
+      <section class="grid" id="products" aria-label="Productos"></section>
+    </section>
+    <p id="load-state" role="status">Cargando productos…</p>
+    <noscript>Activa JavaScript para explorar el catálogo.</noscript>
+  </main>
+  <nav class="bottom" aria-label="Navegación principal"><button class="active" id="home" aria-current="page"><i
+        data-lucide="house"></i>Inicio</button><button id="catalogue"><i
+        data-lucide="layout-grid"></i>Catálogo</button><button id="contact" class="whatsapp"><i
+        data-lucide="message-circle"></i>WhatsApp</button></nav>
+  <dialog id="menu-dialog">
+    <div class="dialog-head">
+      <h2>Ventas José Ramos</h2><button class="close" aria-label="Cerrar" data-close><i data-lucide="x"></i></button>
+    </div>
+    <div id="menu-items"></div>
+  </dialog>
+  <dialog id="filter-dialog">
+    <div class="dialog-head">
+      <h2>Filtrar productos</h2><button class="close" aria-label="Cerrar" data-close><i data-lucide="x"></i></button>
+    </div><label class="field">Categoría<select id="category-filter"></select></label><label class="field">Ordenar
+      por<select id="sort">
+        <option value="default">Destacados</option>
+        <option value="az">Nombre A–Z</option>
+        <option value="asc">Menor precio</option>
+        <option value="desc">Mayor precio</option>
+      </select></label>
+    <div class="price-range">
+      <label class="field">Desde (MXN)<input id="min-price" type="number" min="0" step="0.01"
+          inputmode="decimal"></label>
+      <label class="field">Hasta (MXN)<input id="max-price" type="number" min="0" step="0.01"
+          inputmode="decimal"></label>
+    </div>
+    <p id="filter-note">El rango incluye los productos con precio publicado.</p><button class="dialog-action"
+      id="apply-filter">Aplicar filtros</button><button class="dialog-link" id="reset">Limpiar filtros</button>
+  </dialog>
+  <dialog id="detail" aria-labelledby="detail-name">
+    <div class="dialog-head">
+      <h2 id="detail-name"></h2><button class="close" aria-label="Cerrar" data-close><i data-lucide="x"></i></button>
+    </div><img class="detail-img" id="detail-img" alt="">
+    <div class="detail-photos" id="detail-photos" role="group" aria-label="Fotos del producto" hidden></div>
+    <p class="price" id="detail-price"></p>
+    <p id="detail-description"></p>
+    <dl id="detail-meta"></dl><button class="dialog-action" id="detail-contact">Consultar por WhatsApp</button>
+  </dialog>
+  <dialog id="contact-dialog">
+    <div class="dialog-head">
+      <h2>Consultar producto</h2><button class="close" aria-label="Cerrar" data-close><i data-lucide="x"></i></button>
+    </div>
+    <p>El número de WhatsApp de la tienda aún no está configurado. Puedes copiar la consulta.</p>
+    <p id="message-text"></p><button class="dialog-action" id="copy-message">Copiar consulta</button>
+  </dialog>
+
+  <script src="assets/lucide.js" defer></script>
+  <script src="products-local.js" defer></script>
+  <script src="catalogo.js" defer></script>
+</body>
+
+</html>

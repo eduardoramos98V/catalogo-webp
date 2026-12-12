@@ -1,0 +1,11 @@
+{
+  "name": "ventas-jose-ramos",
+  "private": true,
+  "engines": { "node": ">=22.12" },
+  "scripts": {
+    "build": "node preparar-sitio.mjs",
+    "dev": "npx netlify-cli dev",
+    "test": "node --test netlify/lib/inventory.test.mjs"
+  },
+  "dependencies": { "@netlify/blobs": "11.1.12" }
+}
