@@ -572,5 +572,34 @@
       "M"
     ],
     "availability": "Disponible"
+  },
+  {
+    "id": 67,
+    "name": "Cobija Alaska Modern Red King",
+    "category": "Cobertores",
+    "description": "Juego Smiling Home Alaska de tres piezas con un cobertor y dos fundas de almohada.",
+    "price": 550,
+    "images": [
+      "catalogo-webp/cobertores/cobija-alaska-king-modern-red.webp"
+    ],
+    "sizes": [
+      "King"
+    ],
+    "availability": "Disponible"
+  },
+  {
+    "id": 68,
+    "name": "Playera Yazbek de manga larga",
+    "category": "Ropa",
+    "description": "Playera de manga larga en colores azul, crema, verde, negro, gris y vino.",
+    "price": 125,
+    "images": [
+      "catalogo-webp/ropa/playeras-azul-crema-verde-Manga larga talla L.webp",
+      "catalogo-webp/ropa/playeras-negra-gris-vino-manga larga talla L.webp"
+    ],
+    "sizes": [
+      "L"
+    ],
+    "availability": "Disponible"
   }
 ]
