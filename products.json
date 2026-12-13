@@ -556,5 +556,21 @@
       "L"
     ],
     "availability": "Disponible"
+  },
+  {
+    "id": 66,
+    "name": "Playera Yazbek de manga corta",
+    "category": "Ropa",
+    "description": "Playera básica de cuello redondo en colores surtidos.",
+    "price": 80,
+    "images": [
+      "catalogo-webp/ropa/Playera manga corta talla M. 80 CU.webp",
+      "catalogo-webp/ropa/playera-verde-oscuro- manga corta talla M. 80 CU.webp",
+      "catalogo-webp/ropa/playeras-verde-gris-crema- manga corta talla M. 80 CU.webp"
+    ],
+    "sizes": [
+      "M"
+    ],
+    "availability": "Disponible"
   }
 ]
