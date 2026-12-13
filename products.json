@@ -525,5 +525,35 @@
       "13"
     ],
     "availability": "Disponible"
+  },
+  {
+    "id": 64,
+    "name": "Playera de manga larga",
+    "category": "Ropa",
+    "description": "Playera de manga larga en color negro o gris.",
+    "price": 125,
+    "images": [
+      "catalogo-webp/ropa/Plallera manga larga talla S   125 CU.webp"
+    ],
+    "sizes": [
+      "S"
+    ],
+    "availability": "Disponible"
+  },
+  {
+    "id": 65,
+    "name": "Playera térmica",
+    "category": "Ropa",
+    "description": "Playera térmica en color gris o negro.",
+    "price": 180,
+    "images": [
+      "catalogo-webp/ropa/Plallera térmica talla S M L. 180 CU.webp"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "availability": "Disponible"
   }
 ]
