@@ -206,7 +206,7 @@
     "sizes": [
       "Queen"
     ],
-    "availability": "Por confirmar"
+    "availability": "Disponible"
   },
   {
     "id": 41,
@@ -220,7 +220,7 @@
     "sizes": [
       "5"
     ],
-    "availability": "Por confirmar"
+    "availability": "Disponible"
   },
   {
     "id": 42,
@@ -305,7 +305,7 @@
     "sizes": [
       "Queen"
     ],
-    "availability": "Por confirmar"
+    "availability": "Disponible"
   },
   {
     "id": 48,
@@ -320,7 +320,7 @@
     "sizes": [
       "Queen"
     ],
-    "availability": "Por confirmar"
+    "availability": "Disponible"
   },
   {
     "id": 50,
@@ -350,6 +350,179 @@
     "sizes": [
       "34",
       "36"
+    ],
+    "availability": "Disponible"
+  },
+  {
+    "id": 52,
+    "name": "Chamarra de franela para mujer rosa y café",
+    "category": "Ropa",
+    "description": "Chamarra de franela para mujer con diseño a cuadros en tonos rosa y café.",
+    "price": 450,
+    "images": [
+      "catalogo-webp/ropa/camisa-franela-mujer-rosa-cafe.webp"
+    ],
+    "sizes": [
+      "M"
+    ],
+    "availability": "Disponible"
+  },
+  {
+    "id": 53,
+    "name": "Pijama de mujer morada con diseño LOVE",
+    "category": "Ropa",
+    "description": "Pijama de mujer de dos piezas en color morado con diseño LOVE y pantalón estampado.",
+    "price": 280,
+    "images": [
+      "catalogo-webp/ropa/pijama-infantil-love.webp"
+    ],
+    "sizes": [
+      "S"
+    ],
+    "availability": "Disponible"
+  },
+  {
+    "id": 54,
+    "name": "Chamarra de franela para mujer gris oscuro",
+    "category": "Ropa",
+    "description": "Chamarra de franela para mujer con diseño a cuadros en tonos gris oscuro.",
+    "price": 450,
+    "images": [
+      "catalogo-webp/ropa/camisa-franela-mujer-gris-oscuro.webp"
+    ],
+    "sizes": [
+      "M"
+    ],
+    "availability": "Disponible"
+  },
+  {
+    "id": 55,
+    "name": "Chamarra de franela para hombre azul",
+    "category": "Ropa",
+    "description": "Chamarra de franela para hombre con diseño a cuadros en tonos azules.",
+    "price": 450,
+    "images": [
+      "catalogo-webp/ropa/camisa-franela-mujer-azul.webp"
+    ],
+    "sizes": [
+      "M"
+    ],
+    "availability": "Disponible"
+  },
+  {
+    "id": 56,
+    "name": "Chamarra de franela para hombre gris con negro",
+    "category": "Ropa",
+    "description": "Chamarra de franela para hombre con diseño a cuadros en tonos gris y negro.",
+    "price": 450,
+    "images": [
+      "catalogo-webp/ropa/camisa-franela-mujer-gris-negro.webp"
+    ],
+    "sizes": [
+      "M"
+    ],
+    "availability": "Disponible"
+  },
+  {
+    "id": 57,
+    "name": "Pijama de mujer azul marino con gatito",
+    "category": "Ropa",
+    "description": "Pijama de mujer de dos piezas azul marino con diseño de gatito y pantalón de lunares.",
+    "price": 280,
+    "images": [
+      "catalogo-webp/ropa/pijama-infantil-gatito.webp"
+    ],
+    "sizes": [
+      "S"
+    ],
+    "availability": "Disponible"
+  },
+  {
+    "id": 58,
+    "name": "Cobertor Alaska de girasoles King",
+    "category": "Cobertores",
+    "description": "Juego Smiling Home Alaska de tres piezas con estampado de girasoles: un cobertor y dos fundas de almohada.",
+    "price": 550,
+    "images": [
+      "catalogo-webp/cobertores/Cobertor-girasol-king.webp"
+    ],
+    "sizes": [
+      "King"
+    ],
+    "availability": "Disponible"
+  },
+  {
+    "id": 59,
+    "name": "Cobertor Alaska de girasoles Queen",
+    "category": "Cobertores",
+    "description": "Juego Smiling Home Alaska de tres piezas con estampado de girasoles: un cobertor y dos fundas de almohada.",
+    "price": 475,
+    "images": [
+      "catalogo-webp/cobertores/Cobertor-girasol-queen.webp"
+    ],
+    "sizes": [
+      "Queen"
+    ],
+    "availability": "Disponible"
+  },
+  {
+    "id": 60,
+    "name": "Pantalón de caballero talla 34",
+    "category": "Ropa",
+    "description": "Pantalón de mezclilla para caballero.",
+    "price": 300,
+    "images": [
+      "catalogo-webp/ropa/Pantalones-caballero-T34.webp"
+    ],
+    "sizes": [
+      "34"
+    ],
+    "availability": "Disponible"
+  },
+  {
+    "id": 61,
+    "name": "Pantalón acampanado de mujer",
+    "category": "Ropa",
+    "description": "Pantalón de mezclilla de corte acampanado.",
+    "price": 300,
+    "images": [
+      "catalogo-webp/ropa/Pantalón de mujer acampanado talla 9. 11. 13 y 15.webp"
+    ],
+    "sizes": [
+      "9",
+      "11",
+      "13",
+      "15"
+    ],
+    "availability": "Disponible"
+  },
+  {
+    "id": 62,
+    "name": "Pantalón holgado de mujer",
+    "category": "Ropa",
+    "description": "Pantalón de mezclilla de corte holgado.",
+    "price": 330,
+    "images": [
+      "catalogo-webp/ropa/Pantalón de mujer olgado talla 7  9. Y. 11.  330 CU.webp"
+    ],
+    "sizes": [
+      "7",
+      "9",
+      "11"
+    ],
+    "availability": "Disponible"
+  },
+  {
+    "id": 63,
+    "name": "Pantalón skinny de mujer",
+    "category": "Ropa",
+    "description": "Pantalón de mezclilla de corte skinny.",
+    "price": 300,
+    "images": [
+      "catalogo-webp/ropa/Pantalón de mujer skini talla 13. 300CU.webp"
+    ],
+    "sizes": [
+      "13"
     ],
     "availability": "Disponible"
   }
