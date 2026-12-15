@@ -194,21 +194,6 @@
     "availability": "Disponible"
   },
   {
-    "id": 40,
-    "name": "Cobertor New York rojo",
-    "category": "Cobertores",
-    "description": "Juego Smiling Home de tres piezas con un cobertor rojo de pelo largo y dos fundas de almohada.",
-    "price": 600,
-    "images": [
-      "catalogo-webp/cobertores/cobertor-new-york-rojo-frente.webp",
-      "catalogo-webp/cobertores/cobertor-new-york-rojo-reverso.webp"
-    ],
-    "sizes": [
-      "Queen"
-    ],
-    "availability": "Disponible"
-  },
-  {
     "id": 41,
     "name": "Conjunto infantil Seventy Three",
     "category": "Ropa",
@@ -219,20 +204,6 @@
     ],
     "sizes": [
       "5"
-    ],
-    "availability": "Disponible"
-  },
-  {
-    "id": 42,
-    "name": "Chamarra casual a cuadros AND",
-    "category": "Ropa",
-    "description": null,
-    "price": 450,
-    "images": [
-      "catalogo-webp/ropa/producto-01.webp"
-    ],
-    "sizes": [
-      "M"
     ],
     "availability": "Disponible"
   },
@@ -293,36 +264,6 @@
     "availability": "Disponible"
   },
   {
-    "id": 47,
-    "name": "Cobertor New York Hot Pink",
-    "category": "Cobertores",
-    "description": "Juego Smiling Home shaggy de 3 piezas tamaño Queen: un cobertor y dos fundas.",
-    "price": 600,
-    "images": [
-      "catalogo-webp/cobertores/cobertor-fucsia-frente.webp",
-      "catalogo-webp/cobertores/cobertor-fucsia-reverso.webp"
-    ],
-    "sizes": [
-      "Queen"
-    ],
-    "availability": "Disponible"
-  },
-  {
-    "id": 48,
-    "name": "Cobertor New York Rose",
-    "category": "Cobertores",
-    "description": "Juego Smiling Home shaggy de 3 piezas tamaño Queen: un cobertor y dos fundas.",
-    "price": 600,
-    "images": [
-      "catalogo-webp/cobertores/cobertor-rosa-frente.webp",
-      "catalogo-webp/cobertores/cobertor-rosa-reverso.webp"
-    ],
-    "sizes": [
-      "Queen"
-    ],
-    "availability": "Disponible"
-  },
-  {
     "id": 50,
     "name": "Pantalón negro de mezclilla",
     "category": "Ropa",
@@ -354,20 +295,6 @@
     "availability": "Disponible"
   },
   {
-    "id": 52,
-    "name": "Chamarra de franela para mujer rosa y café",
-    "category": "Ropa",
-    "description": "Chamarra de franela para mujer con diseño a cuadros en tonos rosa y café.",
-    "price": 450,
-    "images": [
-      "catalogo-webp/ropa/camisa-franela-mujer-rosa-cafe.webp"
-    ],
-    "sizes": [
-      "M"
-    ],
-    "availability": "Disponible"
-  },
-  {
     "id": 53,
     "name": "Pijama de mujer morada con diseño LOVE",
     "category": "Ropa",
@@ -389,20 +316,6 @@
     "price": 450,
     "images": [
       "catalogo-webp/ropa/camisa-franela-mujer-gris-oscuro.webp"
-    ],
-    "sizes": [
-      "M"
-    ],
-    "availability": "Disponible"
-  },
-  {
-    "id": 55,
-    "name": "Chamarra de franela para hombre azul",
-    "category": "Ropa",
-    "description": "Chamarra de franela para hombre con diseño a cuadros en tonos azules.",
-    "price": 450,
-    "images": [
-      "catalogo-webp/ropa/camisa-franela-mujer-azul.webp"
     ],
     "sizes": [
       "M"
@@ -570,20 +483,6 @@
     ],
     "sizes": [
       "M"
-    ],
-    "availability": "Disponible"
-  },
-  {
-    "id": 67,
-    "name": "Cobija Alaska Modern Red King",
-    "category": "Cobertores",
-    "description": "Juego Smiling Home Alaska de tres piezas con un cobertor y dos fundas de almohada.",
-    "price": 550,
-    "images": [
-      "catalogo-webp/cobertores/cobija-alaska-king-modern-red.webp"
-    ],
-    "sizes": [
-      "King"
     ],
     "availability": "Disponible"
   },
